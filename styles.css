@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    color: white;
+}
+
+
+#container {
+    background: url("./img/background.jpeg");
+    padding-bottom: 140px;
+}
+
+#logo-netflix {
+    height: 35px;
+
+}
+
+
+
+#botao-entrar {
+    background: #e50914;
+    font-size: 16px;
+    padding: 10px 18px 10px 18px;
+    border: none;
+    border-radius: 4px;
+    float: right;
+    cursor: pointer;
+}
+
+#cabecalho {
+    padding: 28px 56px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+    width: 700px;
+    max-width: 90%;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 140px;
+}
+
+#paragrafo-principal {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 14px;
+
+}
+
+#paragrafo-assistir {
+    font-size: 16px;
+    text-align: center;
+    margin-top: 24px;
+}
+
+input {
+    width: 100%x;
+    max-width: 400px;
+    padding-left: 10px;
+    border-radius: 3px;
+    border-color: #fbfbfb;
+    background: transparent;
+
+    
+}
+
+#formulario input {
+    background-color: rgba(0, 0, 0, 0.4); 
+    color: white; 
+    padding: 16px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#formulario input::placeholder {
+    color: white; 
+    opacity: 1;   
+    
+}
+
+#botao-email {
+    width: 200px;
+    background-color: #e50914;
+    padding-left: 10px;
+    border: 0;
+    font-size: 25px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+#botao-email:hover {
+    opacity: 0.8;
+}
+
+
+
+
+/* SÓ POSSO USAR MEU JUSTIFY-CONTENT QUANDO MEU DISPLAY FOR FLEX*/
+
+#formulario {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    height: 60px;
+    margin-bottom: 40px;
+    gap: 10px;
+}
+
+#rodape {
+    background-color: #000000;
+    border-top: 10px solid #303030;
+    padding: 50px 0;
+}
+
+h2 {
+    font-size: 40px;
+    text-align: center;
+   
+
+}
+
+
+
+#botao-pergunta {
+    width: 90%;
+    max-width: 800px;
+    background-color: #303030;
+    height: 50px;
+    border: 0;
+    font-size: 24px;
+    margin-top: 40px;
+    text-align: left;
+    padding: 0 24px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    cursor: pointer;
+}
+
+
+#imagem-pergunta {
+    float: right;
+    transform: rotate(45deg);
+}
+
+
+#imagem-pergunta-girar{
+    float: right;
+    margin-top: 8px;
+    transform: rotate(90deg);
+}
+
+#pergunta {
+    width: 90%;
+    max-width: 800px;
+    background-color: #303030;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 3px;
+    padding: 24px;
+    font-size: 24px;
+    display:none;
+}
+
+.paragrafo-pergunta {
+    font-size: 24px;
+}
+
+/*<script>
+    // ==========================================
+    // ESTUDO DE JAVASCRIPT: MENU ABRE E FECHA
+    // ==========================================
+
+    // O que é uma função? É como uma receita de bolo ou um combo de comandos.
+    // Você dá um nome para ela (neste caso, o criador escolheu o nome engraçado 
+    // de "abacate", mas poderia ser qualquer nome) e guarda os passos lá dentro 
+    // para usar depois.
+    function abacate(){
+
+        // O que acontece dentro da receita (if / else)?
+        // O computador faz uma pergunta do tipo "E se...?":
+        if(menu.style.display == "none") {
+            // Se o menu estiver invisível (none): o computador faz ele 
+            // aparecer (block) e faz a setinha girar.
+            menu.style.display = "block"
+            imagem.id = "imagem-pergunta-girar"
+        } else { 
+            // Senão (se ele já estava aberto): o computador esconde o 
+            // menu de novo e desgira a setinha.
+            menu.style.display = "none"
+            imagem.id = "imagem-pergunta"
+        }
+    }
+</script> */
